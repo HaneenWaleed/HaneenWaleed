@@ -28,6 +28,15 @@ I enjoy exploring new technologies, solving problems, and continuously improving
 [![My Skills](https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode,figma)](https://skillicons.dev)
 
 
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=HaneenWaleed&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HaneenWaleed&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+
 ### 📌 Featured Projects
 
 Coming soon...
