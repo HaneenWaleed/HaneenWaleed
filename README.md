@@ -12,12 +12,21 @@ I enjoy exploring new technologies, solving problems, and continuously improving
 - 🌱 Currently expanding my knowledge of Backend Development and Software Engineering.
 - 🚀 Always learning and building new projects.
 
-### 🛠️ Technologies & Tools
 
-**Frontend:** HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS
-**Backend:** PHP, Laravel
-**Database:** MySQL, PostgreSQL
-**Tools:** Git, GitHub, VS Code, Figma
+### 💻 Tech Stack
+
+**Frontend Development**
+
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind)](https://skillicons.dev)
+
+**Backend Development**
+
+[![My Skills](https://skillicons.dev/icons?i=php,laravel)](https://skillicons.dev)
+
+**Databases & Tools**
+
+[![My Skills](https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode,figma)](https://skillicons.dev)
+
 
 ### 📌 Featured Projects
 
