@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Haneen Walid 👋
 
-<!--
-**HaneenWaleed/HaneenWaleed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science Student | Full-Stack Developer
 
-Here are some ideas to get you started:
+I'm a Computer Science student at Menoufia University, passionate about building modern web applications and developing practical software solutions.
+I enjoy exploring new technologies, solving problems, and continuously improving my development skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👩‍💻 About Me
+
+- 🎓 Computer Science Student at Menoufia University.
+- 💻 Interested in Full-Stack Web Development.
+- 🌱 Currently expanding my knowledge of Backend Development and Software Engineering.
+- 🚀 Always learning and building new projects.
+
+### 🛠️ Technologies & Tools
+
+**Frontend:** HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS
+**Backend:** PHP, Laravel
+**Database:** MySQL, PostgreSQL
+**Tools:** Git, GitHub, VS Code, Figma
+
+### 📌 Featured Projects
+
+Coming soon...
+
+### 🤝 Connect With Me
+
+- LinkedIn: www.linkedin.com/in/haneen-waleed-abedlwahed
+- Portfolio: Coming soon
+
+---
+
+*Always learning. Always building. Always growing.* ✨
