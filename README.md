@@ -45,9 +45,48 @@ I enjoy exploring new technologies, solving problems, and continuously improving
 </p>
 
 
-### 📌 Featured Projects
+ ## 🚀 Featured Projects
 
-Coming soon...
+### 🏡 [HOMI – Smart Home Planning & Cost Estimation](https://github.com/HaneenWaleed/Homi)
+A full-stack web application that helps users explore architectural house plans and estimate construction costs.
+
+- **Type:** Team Graduation Project – DEPI
+- **Tech:** React, Node.js, Supabase
+- **Live Demo:** [Explore HOMI](https://hommi-app.vercel.app/)
+
+### ☕ [Savora Cafe](https://github.com/HaneenWaleed/Savora-Cafe)
+A full-stack cafe management and web application developed as an ITI graduation project.
+
+- **Type:** Team Graduation Project – ITI
+- **Tech:** PHP, Laravel, JavaScript, MySQL
+
+### 📚 [StudyPrime – Smart Study Companion](https://github.com/HaneenWaleed/StudyPrime)
+A study companion web application designed to help students stay focused and organize their study routines using productivity tools.
+
+- **Type:** Team Project
+- **Tech:** HTML, CSS, JavaScript, Local Storage
+- **Live Demo:** [Try StudyPrime](https://haneenwaleed.github.io/StudyPrime/)
+
+### ✅ [Task-Flow](https://github.com/HaneenWaleed/Task-Flow)
+A simple React task management application for creating, editing, deleting, and tracking daily tasks.
+
+- **Type:** Individual Project
+- **Tech:** React, JavaScript, HTML, CSS
+- **Native Version:** [Try Task-Flow](https://haneenwaleed.github.io/taskflow/)
+
+### ✨ [Aurora-AI](https://github.com/HaneenWaleed/Aurora-Ai)
+A futuristic AI SaaS-inspired landing page featuring modern visual effects, animations, and an interactive frontend experience.
+
+- **Type:** Individual Project
+- **Tech:** HTML, CSS, JavaScript
+- **Live Demo:** [Explore Aurora-AI](https://haneenwaleed.github.io/Aurora-Ai/)
+
+### 🎮 [Gaming Website](https://github.com/HaneenWaleed/Gamming-Website)
+A gaming-themed frontend website developed as a team project to practice web development and interface implementation.
+
+- **Type:** Team Project
+- **Tech:** HTML, CSS, JavaScript
+- **Live Demo:** [Explore Aurora-AI](https://haneenwaleed.github.io/Gamming-Website/)
 
 ### 🤝 Connect With Me
 
