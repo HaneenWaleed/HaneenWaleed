@@ -38,6 +38,12 @@ I enjoy exploring new technologies, solving problems, and continuously improving
 </p>
 
 
+### 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=HaneenWaleed&theme=tokyonight&hide_border=true" />
+</p>
+
 
 ### 📌 Featured Projects
 
